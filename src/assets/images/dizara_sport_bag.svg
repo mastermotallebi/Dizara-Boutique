@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#EFEFEF"/>
+  <ellipse cx="300" cy="458" rx="195" ry="18" fill="#000" fill-opacity="0.08"/>
+  <!-- Carry Straps -->
+  <path d="M220 260V196C220 156 252 132 300 132C348 132 380 156 380 196V260" stroke="#18181B" stroke-width="18" stroke-linecap="round"/>
+  <!-- Duffel Main Cylinder Body -->
+  <rect x="108" y="238" width="384" height="204" rx="84" fill="#18181B"/>
+  <!-- Side Panel Highlights -->
+  <ellipse cx="182" cy="340" rx="68" ry="100" fill="#232327"/>
+  <ellipse cx="418" cy="340" rx="68" ry="100" fill="#232327"/>
+  <!-- Vertical Webbing Straps -->
+  <rect x="206" y="238" width="28" height="204" fill="#2D2D34"/>
+  <rect x="366" y="238" width="28" height="204" fill="#2D2D34"/>
+  <!-- Signature Dizara Red Zipper Track -->
+  <rect x="180" y="242" width="240" height="10" rx="5" fill="#E60000"/>
+  <rect x="292" y="236" width="16" height="22" rx="4" fill="#E4E4E7"/>
+  <!-- Front Zip Pocket -->
+  <rect x="252" y="330" width="96" height="62" rx="14" fill="#232327" stroke="#3F3F46" stroke-width="2"/>
+  <line x1="264" y1="348" x2="336" y2="348" stroke="#E4E4E7" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "بوتیک دیزارا",
+  "description": "فروشگاه اینترنتی بوتیک دیزارا — فروش حضوری و آنلاین پوشاک زنانه، استایل کژوال و پوشاک ورزشی دیزارا اسپرت (همدان، پاساژ سعیدیه)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

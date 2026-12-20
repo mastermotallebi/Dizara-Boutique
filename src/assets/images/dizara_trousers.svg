@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#EFEFEF"/>
+  <ellipse cx="300" cy="522" rx="145" ry="16" fill="#000" fill-opacity="0.06"/>
+  <!-- Wide-leg tailored trousers -->
+  <path d="M214 96H386L396 146L432 508H326L300 264L274 508H168L204 146L214 96Z" fill="#232327"/>
+  <!-- Waistband -->
+  <path d="M212 96H388L392 132H208L212 96Z" fill="#18181B"/>
+  <!-- Belt loops -->
+  <rect x="234" y="96" width="8" height="36" rx="2" fill="#323238"/>
+  <rect x="296" y="96" width="8" height="36" rx="2" fill="#323238"/>
+  <rect x="358" y="96" width="8" height="36" rx="2" fill="#323238"/>
+  <!-- Pleat crease highlights -->
+  <path d="M250 132L224 504" stroke="#3F3F46" stroke-width="3" stroke-linecap="round" stroke-opacity="0.6"/>
+  <path d="M350 132L376 504" stroke="#3F3F46" stroke-width="3" stroke-linecap="round" stroke-opacity="0.6"/>
+  <path d="M276 132L284 220" stroke="#3F3F46" stroke-width="2" stroke-opacity="0.5"/>
+  <path d="M324 132L316 220" stroke="#3F3F46" stroke-width="2" stroke-opacity="0.5"/>
+  <!-- Fly seam & pockets -->
+  <path d="M300 132V232" stroke="#141416" stroke-width="2.5"/>
+  <path d="M216 148Q242 182 222 226" stroke="#141416" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M384 148Q358 182 378 226" stroke="#141416" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Button -->
+  <circle cx="294" cy="114" r="5" fill="#52525B"/>
+</svg>

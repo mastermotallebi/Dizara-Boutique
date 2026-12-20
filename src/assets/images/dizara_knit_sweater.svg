@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#EFEFEF"/>
+  <ellipse cx="300" cy="495" rx="150" ry="18" fill="#000" fill-opacity="0.06"/>
+  <!-- Ribbed Knit Sweater -->
+  <path d="M204 114L122 178L94 428L152 436L182 248L188 468H412L418 248L448 436L506 428L478 178L396 114C372 138 338 148 300 148C262 148 228 138 204 114Z" fill="#E3DDD5"/>
+  <!-- Mock Neck Collar -->
+  <path d="M226 98C226 98 258 110 300 110C342 110 374 98 374 98L392 130C362 152 332 158 300 158C268 158 238 152 208 130L226 98Z" fill="#D6CFC6"/>
+  <path d="M228 104C252 116 348 116 372 104" stroke="#C5BCB0" stroke-width="2"/>
+  <!-- Subtle knit ribs -->
+  <g stroke="#CFC7BC" stroke-width="2.5" stroke-opacity="0.75">
+    <line x1="216" y1="158" x2="216" y2="442"/>
+    <line x1="238" y1="162" x2="238" y2="442"/>
+    <line x1="260" y1="166" x2="260" y2="442"/>
+    <line x1="282" y1="168" x2="282" y2="442"/>
+    <line x1="300" y1="168" x2="300" y2="442"/>
+    <line x1="318" y1="168" x2="318" y2="442"/>
+    <line x1="340" y1="166" x2="340" y2="442"/>
+    <line x1="362" y1="162" x2="362" y2="442"/>
+    <line x1="384" y1="158" x2="384" y2="442"/>
+  </g>
+  <!-- Hem & Cuffs -->
+  <rect x="188" y="440" width="224" height="28" rx="4" fill="#CFC6B9"/>
+  <path d="M97 404L156 412L152 436L94 428L97 404Z" fill="#CFC6B9"/>
+  <path d="M503 404L444 412L448 436L506 428L503 404Z" fill="#CFC6B9"/>
+  <!-- Side seam shading -->
+  <path d="M188 248L192 468" stroke="#BFB5A8" stroke-width="3"/>
+  <path d="M412 248L408 468" stroke="#BFB5A8" stroke-width="3"/>
+</svg>

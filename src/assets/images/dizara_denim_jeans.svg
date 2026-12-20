@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#EFEFEF"/>
+  <ellipse cx="300" cy="522" rx="152" ry="16" fill="#000" fill-opacity="0.06"/>
+  <!-- Straight Baggy Raw Denim Jeans -->
+  <path d="M210 96H390L404 166L430 508H326L300 264L274 508H170L196 166L210 96Z" fill="#465D78"/>
+  <!-- Waistband -->
+  <path d="M208 96H392L394 132H206L208 96Z" fill="#3B4F66"/>
+  <!-- Front pockets -->
+  <path d="M208 134Q244 150 250 186" stroke="#2C3C4F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M392 134Q356 150 350 186" stroke="#2C3C4F" stroke-width="3" stroke-linecap="round"/>
+  <!-- Contrast stitching -->
+  <path d="M208 130H392" stroke="#D4A373" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M300 132V232" stroke="#D4A373" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Subtle washed thigh highlights -->
+  <ellipse cx="242" cy="296" rx="28" ry="86" fill="#FFFFFF" fill-opacity="0.09"/>
+  <ellipse cx="358" cy="296" rx="28" ry="86" fill="#FFFFFF" fill-opacity="0.09"/>
+  <!-- Belt loops & button -->
+  <rect x="234" y="96" width="9" height="36" rx="2" fill="#314256"/>
+  <rect x="296" y="96" width="9" height="36" rx="2" fill="#314256"/>
+  <rect x="357" y="96" width="9" height="36" rx="2" fill="#314256"/>
+  <circle cx="300" cy="114" r="7" fill="#D4D4D8" stroke="#2C3C4F" stroke-width="2"/>
+  <!-- Rolled hem detail -->
+  <rect x="170" y="486" width="104" height="22" fill="#3B4F66"/>
+  <rect x="326" y="486" width="104" height="22" fill="#3B4F66"/>
+</svg>

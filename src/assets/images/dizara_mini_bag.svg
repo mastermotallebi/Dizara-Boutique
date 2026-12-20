@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#EFEFEF"/>
+  <ellipse cx="300" cy="482" rx="165" ry="18" fill="#000" fill-opacity="0.08"/>
+  <!-- Shoulder Handle Strap -->
+  <path d="M206 270C206 138 242 96 300 96C358 96 394 138 394 270" stroke="#18181B" stroke-width="24" stroke-linecap="round"/>
+  <path d="M206 270C206 138 242 96 300 96C358 96 394 138 394 270" stroke="#2D2D34" stroke-width="6" stroke-linecap="round"/>
+  <!-- Structured Leather Body -->
+  <path d="M148 258C148 242 162 230 178 230H422C438 230 452 242 452 258L472 440C474 456 461 470 445 470H155C139 470 126 456 128 440L148 258Z" fill="#18181B"/>
+  <!-- Flap -->
+  <path d="M146 258C146 242 160 230 178 230H422C440 230 454 242 454 258L438 344C435 358 422 368 408 368H192C178 368 165 358 162 344L146 258Z" fill="#232327"/>
+  <!-- Subtle red edge piping -->
+  <path d="M162 344C165 358 178 368 192 368H408C422 368 435 358 438 344" stroke="#E60000" stroke-width="3" stroke-opacity="0.85"/>
+  <!-- Hardware Clasp -->
+  <rect x="274" y="348" width="52" height="30" rx="6" fill="#E4E4E7"/>
+  <rect x="284" y="356" width="32" height="14" rx="3" fill="#18181B"/>
+  <!-- Metallic strap rings -->
+  <circle cx="206" cy="242" r="10" fill="#D4D4D8" stroke="#18181B" stroke-width="3"/>
+  <circle cx="394" cy="242" r="10" fill="#D4D4D8" stroke="#18181B" stroke-width="3"/>
+  <!-- Stitching -->
+  <path d="M170 250H430" stroke="#3F3F46" stroke-width="1.5" stroke-dasharray="6 5"/>
+</svg>
